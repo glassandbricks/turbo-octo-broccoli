@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.example.questadbmenu'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.example.questadbmenu'
+        minSdk 26
+        targetSdk 29
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.debug } }
+}
